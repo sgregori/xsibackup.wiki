@@ -1,0 +1,1 @@
+./xsibackup --backup-point="IP:22:/vmfs/volumes/datastore1:/" --backup-type=custom --backup-vms="VMNAME"
