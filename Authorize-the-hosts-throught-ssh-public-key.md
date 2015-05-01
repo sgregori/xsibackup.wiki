@@ -1,5 +1,10 @@
+On the ESXI SOURCE:
+```bash
 /usr/lib/vmware/openssh/bin/ssh-keygen
+cat /root/.ssh/id_rsa.pub
+```
 
-copy id_rsa.pub content to:
-
+On the ESXI TARGET:
+```bash
 /etc/ssh/keys-root/authorized_keys
+```
